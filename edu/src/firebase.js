@@ -6,12 +6,12 @@ import { getFirestore } from "firebase/firestore";
 
 // Your web app's Firebase configuration
 export const firebaseConfig = {
-    apiKey: "AIzaSyDpZi5cIGVj-WdLKn9di0itO7Rbp6y6Ido",
-    authDomain: "edu-voice-e3c7c.firebaseapp.com",
-    projectId: "edu-voice-e3c7c",
-    storageBucket: "edu-voice-e3c7c.firebasestorage.app",
-    messagingSenderId: "339930556390",
-    appId: "1:339930556390:web:50e58e2a45ee9399b41827"
+    apiKey: "put_your_credentials",
+    authDomain: "put_your_credentials",
+    projectId: "put_your_credentials",
+    storageBucket: "put_your_credentials",
+    messagingSenderId: "put_your_credentials",
+    appId: "put_your_credentials"
 };
 
 // Initialize Firebase
